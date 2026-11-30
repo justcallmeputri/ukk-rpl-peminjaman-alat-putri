@@ -126,7 +126,7 @@
                             <i class="bi bi-cpu-fill"></i>
                         </div>
                         <h3 class="fw-bold text-white mb-1">Portal Peminjaman</h3>
-                        <p class="text-muted small">Sistem Inventaris Alat & Barang RPL</p>
+                        <p class=" text-white small">Sistem Inventaris Alat & Barang RPL</p>
                     </div>
 
                     <!-- Form Login -->
